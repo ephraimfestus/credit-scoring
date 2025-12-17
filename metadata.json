@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Kijiji Credit Platform",
+  "description": "A scalable financial inclusion platform for East Africa using AI scoring on alternative data (inventory, crop yields) to provide input financing for SMEs.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
